@@ -31,5 +31,8 @@ py number_guessing_game.py
 ## Author
 - Akshata Buddhe
 
+ ## Internship 
+ CodeOrbit Tech- Python Programming Internship
+
 ## GitHub Repository
 https://github.com/AKSHATA-BUDDHE/Number_Guessing_Game
