@@ -29,4 +29,7 @@ py number_guessing_game.py
 4. Try to guess the correct number within the given attempts.
 5. Choose whether to play again.
 ## Author
-- Akshata Buddhe 
+- Akshata Buddhe
+
+## GitHub Repository
+https://github.com/AKSHATA-BUDDHE/Number_Guessing_Game
